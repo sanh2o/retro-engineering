@@ -1,0 +1,19 @@
+# Audit trail and follow-up protocol
+
+Use the letters in [the evidence register](../data/sources.json). Page numbers after a hash in a URL count PDF pages, including covers. We checked the printed table headings, Mutha columns and footnotes visually in C through G and I. Other records were consulted via transcriptions or indexed text. Some links can require access or be unavailable. Repository data are transcribed observations. No complete publication scans are distributed.
+
+## What would change the conclusions?
+
+1. **Storage accounting.** A explicitly gives 3,161 Mcft above canal level, separately from 4,911 total. B repeats the total and area. H describes 794 Mcft in seasonal terms. F, G and I deduct 508 for Poona. K identifies 3,955 above the outlet sill by design. These terms agree arithmetically. A changed sill, a changed vertical datum, or a revised definition of the reserved drawdown would weaken the physical comparison. A signed computation using some other denominator would resolve the attribution.
+2. **Volume versus height.** Recover the original crest, the 1897 alteration, any construction cut-down, gauge zeros and full-supply marks in a common survey. C describes two crest sections replaced by one level. F prints a full-supply level that needs independent verification. Do not silently normalise it. For each survey, trace the shoreline area at multiple elevations, integrate over matched elevations and report sensitivity to contour spacing. Test both gross and above-outlet volumes. Never use contemporary bathymetry as the earlier bed without a sediment history.
+3. **Reliability.** Match daily inflows, withdrawals, spill, evaporation, starting stock and end dates across alternatives. Report shortages, excesses, person-hours, interruptions and missed planting windows separately. The seasonal observations in C use two different reference levels. Their arithmetic difference has no interpretation until those levels have been tied. H gives an administrative assessment, with no measured probability.
+4. **Capital and labour.** Follow D and E for 1903–04. The Rs 2,657 difference between works and masonry is consistent with preliminary expenses of Rs 2,020, land of Rs 537 and a branch account of Rs 100 on printed p. 61. The Rs 146 medical entry in the wider establishment account on p. 62 cannot be converted to an injury count. Seek establishment rolls, contractor vouchers, hospital and compensation records in parallel with official reports. Separate famine relief on the right-bank canal in A from the later retrofit. Preserve unknowns as unknowns.
+5. **Evidence of engineering judgement.** Seek the original section, foundation logs, stone and mortar tests, drainage details and load assumptions. M gives a period example only. The teaching graphic assumes a rectangular full-contact section and linear pressure. At or beyond loss of contact its extrapolation diagnoses a limitation of the model. It cannot rate a structure.
+
+## Archive verification
+
+Download 42.pdf, 43.pdf, 44.pdf and 63.pdf from the Sindh Irrigation Department library using the exact links in D, G, I and C without the page fragment. From the directory holding the four files run `sha256sum --check /path/to/research/scan-checksums.txt`. If the host replaces a file, recheck title page and cited passages. The scanned title of 44.pdf says 1909–10. Do not cite that file as the 1906–07 administration report.
+
+## Reuse for later studies
+
+Before reading the outcome, state the available choices, date, information gaps and competing users. Keep a timeline of surveys, material procurement, seasonal constraints, partial benefits, finance and consents. Separate measured days from proposed savings. Test a modern method with period data before adding current observations. Record which person carried the cost and which person gained time. Revise the verdict when contrary evidence survives source checks.

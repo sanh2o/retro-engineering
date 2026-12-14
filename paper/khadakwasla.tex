@@ -1,0 +1,172 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,top=22mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,tabularx,tikz,hyperref}
+\definecolor{lake}{HTML}{166568}
+\definecolor{ink}{HTML}{203336}
+\definecolor{rust}{HTML}{9E4528}
+\definecolor{pale}{HTML}{E5EFEB}
+\hypersetup{colorlinks=true,urlcolor=lake,linkcolor=lake,pdftitle={Eight feet of water -- Khadakwasla},pdfauthor={sanh2o}}
+\setlength\parindent{0pt}\setlength\parskip{6pt}
+\setlength\emergencystretch{1.5em}
+\linespread{1.1}
+\newcommand{\topline}[1]{{\small\sffamily\color{lake}\textbf{RETROENGINEERING}\quad / \quad FIELD STUDY 01\hfill KHADAKWASLA \quad / \quad #1}\par\vspace{4pt}{\color{lake}\hrule}\vspace{12pt}}
+\newcommand{\tit}[1]{{\fontsize{25}{29}\selectfont #1\par}\vspace{2pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\large\bfseries\color{lake}#1\par}\vspace{-3pt}}
+\newcommand{\src}[1]{\hyperlink{#1}{\textsf{[#1]}}}
+\newcommand{\note}[1]{\par\smallskip\begingroup\setlength\fboxsep{10pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-20pt}{#1}}\endgroup\par}
+\newcommand{\entry}[3]{\par\noindent\hypertarget{#1}{\textbf{\color{lake}#1}}\quad\href{#2}{\textbf{#3}}\, }
+\begin{document}\color{ink}
+\topline{FINDINGS}
+{\fontsize{36}{41}\selectfont Eight feet of water\par}
+{\Large\itshape How much storage did the automatic gates add?\par}
+{\small\sffamily sanh2o \quad / \quad Historical engineering working paper 1.0 \quad / \quad December 2026}
+
+In his 1951 memoir, M. Visvesvaraya recalled that his automatic gates raised the retained level at Lake Fife by about eight feet over the original surplus weir and increased storage by about a quarter without raising the dam. \src{J} What, exactly, increased by a quarter?
+
+\note{\textbf{Finding.} The reported gain of 794 million cubic feet equals \textbf{25.12\%} of the earlier volume above canal level and \textbf{16.17\%} of the earlier whole reservoir. The first reading reconciles the published accounts. We cannot establish the author's intended denominator or a measured eight-foot change in seasonal storage.}
+
+\sub{Water that could reach the canals}
+The Mutha canals had to supply Poona, now Pune, and farms downstream by gravity. The early gazetteer puts their bed 59 feet above the river bed. Of the reservoir's 4,911 million cubic feet (Mcft), 3,161 lay above canal level. Subtracting leaves 1,750 below it. Water below that elevation could serve other purposes, but could not enter the canals by gravity at that level. \src{A}\src{B}
+
+\begin{center}
+\begin{tikzpicture}[x=.00245cm,y=1cm,font=\small\sffamily]
+\fill[lake] (0,1.25) rectangle (3161,1.90);
+\fill[ink!22] (3161,1.25) rectangle (4911,1.90);
+\node[white] at (1580,1.575) {Above canal 3,161};
+\node at (4036,1.575) {Below 1,750};
+\node[anchor=west] at (5000,1.575) {4,911};
+\fill[lake] (0,0) rectangle (3161,.65);
+\fill[rust] (3161,0) rectangle (3955,.65);
+\node[white] at (1580,.325) {Earlier above-canal volume};
+\node[white] at (3558,.325) {+794};
+\node[anchor=west] at (4050,.325) {3,955};
+\end{tikzpicture}
+\end{center}
+{\small\textbf{Figure 1.} Top, early total storage. Bottom, later above-outlet design volume reconstructed on the same scale (Mcft). The bars use different lower boundaries. Their difference is not a loss.}
+
+\sub{A second route through the accounts}
+The 1906--07 report describes 794 Mcft of additional dependable end-of-monsoon storage. \src{H} The 1903--04, 1905--06 and 1909--10 reservoir statements list 3,447 Mcft available after deducting 508 for Poona water supply. \src{F}\src{G}\src{I} Restoring the deduction reproduces the later district gazetteer's design contents above the outlet sill. \src{K}
+\[
+ 3{,}161+794=\mathbf{3{,}955}=3{,}447+508\quad\text{Mcft}.
+\]
+This exact match supports a common accounting basis. The publications could share the same estimates. A repeated figure is weak evidence of a fresh measurement.
+\newpage
+\topline{GEOMETRY}
+\tit{A tempting calculation}
+The early surface area was 3,535 acres. \src{A}\src{B} Imagine the lake as a vertical-sided vessel and add eight feet. An acre contains 43,560 square feet. The additional volume would be
+\[
+  3{,}535 \times 8 \times 43{,}560 / 10^6 = 1{,}231.8768\ \text{Mcft}.
+\]
+Dividing by 4,911 gives \textbf{25.08\%}. This estimate looks almost perfect against the memoir, yet exceeds the reported increment by 437.88 Mcft. Its baseline and its numerator have both changed. A rounded percentage alone cannot distinguish the explanations.
+
+\sub{The survey a reconstruction needs}
+Let $A(z)$ be the water surface in acres at elevation $z$ in feet, measured against one benchmark. For a fixed basin between two known water levels,
+\[
+  \Delta V = 0.04356\int_{z_0}^{z_1} A(z)\,dz
+  =0.04356\,\overline A\,(z_1-z_0) \qquad [\text{Mcft}].
+\]
+A surveyor could trace areas at successive contours and sum the intervening layers. Digital terrain tools accelerate the same calculation. A modern surface cannot recover an earlier submerged bed or a lost vertical reference.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Assumed mean area & Acres & Mcft at 8 ft & Feet for 794 Mcft\\
+\midrule
+Early surface held constant & 3,535 & 1,231.88 & 5.156\\
+Linear change between published areas & 3,644 & 1,269.86 & 5.002\\
+Later surface held constant & 3,753 & 1,307.85 & 4.857\\
+Required by the eight-foot hypothesis & 2,278.47 & 794.00 & 8.000\\
+\bottomrule
+\end{tabular*}
+\end{center}
+{\small\textbf{Table 1.} Conditional alternatives. The reports do not establish that the two surfaces bound one interval. The final row solves for area and carries full precision before display. \src{A}\src{G}\src{J}}
+
+\sub{What the geometry rules out}
+If the lower surface was already 3,535 acres and the wetted area only expanded, eight further feet would add at least 1,231.88 Mcft. The reported 794 Mcft cannot describe that same layer under those assumptions. The eight feet may refer to height over a particular crest, while the gain may use another starting level or a dependable seasonal quantity. Earlier planks also retained water. Subtracting an isolated plank reading from eight feet assumes a shared reference and comparable conditions that we cannot establish. \src{C}
+
+\note{\textbf{Uncertainty.} These are sensitivity tests. No probability distribution can be recovered from the listed figures. The values printed to two or three decimals show reproducible arithmetic, not survey precision.}
+\newpage
+\topline{FIELD HISTORY}
+\tit{The work before the gates}
+The original scheme associated with Colonel Fife dates to 1869--79. Rubble masonry on rock formed the barrier. The historical description of rock gives no joint survey, permeability measurements or depth profile of weathering. Modern geological mapping would guide investigation. It could not tell us what a particular excavation exposed then. \src{A}\src{K}
+
+\sub{One project, different dates of service}
+Household supply began with partial works in November 1873. Irrigation followed in February 1874. By 1877--78, earthwork on the right bank had reached mile 64, while water had reached only mile 44. This 20-mile gap measures incomplete delivery, not idleness. Water reached mile 65 in September 1879. The gazetteer records use through to Patas by 1882, even as a portion of the waste weir remained unfinished. \src{A}
+
+A bridge inscription reproduced in the gazetteer records 14 months of famine-relief earthwork on one canal section, with 10,000 people of all ages on an average day and 21,000 at the peak. It groups 390,000 rupees of wages and charitable relief together. Neither a wage rate nor a count of distinct workers follows. These people worked in conditions of acute distress in the 1870s. The figures cannot be transferred to the later gate installation. We found no gate-crew payroll, injury roll or first-person worker testimony in the records reviewed. \src{A}
+
+\sub{A decision with an uncertain monsoon}
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}
+\toprule
+1897 & What the Poona Irrigation District recorded \src{C}\\
+\midrule
+17 June & Seasonal low, 8.40 feet above the canal sluice sill.\\
+18--26 June & Water began rising on the 18th and overflowed on the 26th.\\
+7 August & Largest flood of the year, 3.75 feet above the finished weir crest.\\
+End of September & Crews had installed the standards and planks.\\
+14 October & 4.11 feet above the finished crest. Draw-off began.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+The higher October reading is no contradiction. The planks were holding water in October. The June reading uses a different zero. The report describes changing the crest and strengthening mountings that might break away. This documents remedial work but says little about the protection afforded to workers.
+
+\sub{How the control idea changed}
+Visvesvaraya dates fitting to 1901--03 and credits Geo. Gahagan \& Co. of Bombay with manufacture. The 1903--04 report still describes work nearing completion. \src{J}\src{D} In a later demonstration model a float rose in a well, moving gates through pulleys. As the water receded, the action reversed. \src{L} This illustrates feedback. It does not document the original linkage dimensions, operating reliability or maintenance burden.
+\newpage
+\topline{ACCOUNTS}
+\tit{One year's spending, three totals}
+The 1903--04 narrative reports Rs.~276,190 of gate expenditure and Rs.~278,847 of Mutha canal capital outlay. A credit of Rs.~11,214 applied to portions of the old weir made redundant. The separate capital account lets us check the arithmetic for that year. \src{D}\src{E}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lr@{}}
+\toprule
+Reconciliation & Nominal rupees\\
+\midrule
+Gate spending less credit, matching headworks masonry & $276{,}190-11{,}214=264{,}976$\\
+Canal spending less credit, matching all works & $278{,}847-11{,}214=267{,}633$\\
+Establishment, tools and plant, suspense & $38{,}742+1{,}832-168=40{,}406$\\
+Net outlay for the canal project & $267{,}633+40{,}406=308{,}039$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+The capital account includes the larger canal project. The numerical matches help explain the entries, but assigning overhead to individual contracts requires vouchers. Dividing the annual gate figure by 794 Mcft would omit other years, the life of the works, maintenance, actual deliveries and the value of the alternative.
+
+\sub{Was the design simply conservative?}
+A 1911 technical account discusses the middle-third rule for masonry. \src{M} For a rectangular strip of width $b$ in full contact under a compressive resultant offset by $e$ from its centre, a linear stress assumption gives
+\[
+  \sigma_{\rm edges}/\bar\sigma = 1 \pm 6e/b .
+\]
+At $|e|=b/6$ the lower of the two stresses reaches zero. Beyond this point a joint unable to carry tension may open, breaking the assumed stress distribution. This drawing exercise cannot establish a site safety factor. We have no original stability sheet, foundation tests or verified uplift assumptions. The period reference postdates the work.
+
+\sub{A fair test of modern advantage}
+The 1903--04 engineers already surveyed contours to study silt. \src{D} The later gazetteer gives 3,091 Mcft above the sill in 1941--42, 864 below design. \src{K} Recovering the benchmark history and survey curves matters more here than faster integration. To test modern controls, replay identical inflows, demand and initial storage under alternative operating histories, then compare deliveries, shortages, maintenance and downstream effects. The 1906--07 report records a shortage even while praising the gates. \src{H}
+
+\note{\textbf{Verdict.} The reported increment and above-canal accounts support a gain of about a quarter. The geometry cannot establish the same gain from eight feet alone. We cannot put a defensible number on years saved, injuries avoided or the return on investment.}
+\newpage
+\topline{SOURCE NOTES}
+\tit{Where to check the figures}
+The linked titles lead to the records. Source letters also appear in the exhibit and in the observation ledger. Some archive hosts restrict access or serve noisy transcriptions.
+\begingroup\small
+\entry{A}{https://gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/Poona\%20District/Poona-II/agri_motasthal.html}{Gazetteer of the Bombay Presidency \textperiodcentered{} Poona} Mutha Canals, Lake Fife description and the inscription on the Sholapur road bridge.
+\entry{B}{https://www.qdl.qa/en/archive/81055/vdc_100143597456.0x000060}{Bombay administration report \textperiodcentered{} 1892--93} Printed p. 20, folio 44v, IOR/V/10/304.
+\entry{C}{https://irrigation.sindh.gov.pk/files/Books/63.pdf\#page=25}{Bombay PWD \textperiodcentered{} 1897--98} Poona Irrigation District, p. 22, \S{}\S{}64--65 \textperiodcentered{} PDF 25.
+\entry{D}{https://irrigation.sindh.gov.pk/files/Books/42.pdf\#page=9}{Bombay PWD \textperiodcentered{} 1903--04} Mutha Canals, p. v \textperiodcentered{} PDF 9.
+\entry{E}{https://irrigation.sindh.gov.pk/files/Books/42.pdf\#page=81}{Mutha Canals capital account \textperiodcentered{} 1903--04} Administrative accounts, pp. 61--62 \textperiodcentered{} PDF 81--82.
+\entry{F}{https://irrigation.sindh.gov.pk/files/Books/42.pdf\#page=168}{Reservoir statement \textperiodcentered{} 1903--04} Statistical statements, II, pp. 4--5 \textperiodcentered{} PDF 168--169.
+\entry{G}{https://irrigation.sindh.gov.pk/files/Books/43.pdf\#page=162}{Bombay PWD \textperiodcentered{} 1905--06} Statistical statements, II, p. 4 \textperiodcentered{} PDF 162, column (10) and asterisk.
+\entry{H}{https://qdl.qa/en/archive/81055/vdc_100145400424.0x0000aa}{Bombay administration report \textperiodcentered{} 1906--07} Folio 282v, engineering questions, Lake Fife.
+\entry{I}{https://irrigation.sindh.gov.pk/files/Books/44.pdf\#page=155}{Bombay PWD \textperiodcentered{} 1909--10} Statistical statements, II, pp. 4--5 \textperiodcentered{} PDF 155--156, column (12), note (e).
+\entry{J}{https://www.scribd.com/document/816834934/Memories-of-My-working-life}{M. Visvesvaraya \textperiodcentered{} Memoirs of My Working Life, 1951} Patent Automatic Sluice Gates, pp. 14--15.
+\entry{K}{https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/Poona/PART\%20VI/Chap\%20\%2820\%29/Places\%20Of\%20Interest.htm}{Poona District Gazetteer \textperiodcentered{} Places of Interest} Khadakvasle Dam and Lake Fife, under Poona city water supply.
+\entry{L}{https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/36790/GIPE-057920.pdf?isAllowed=y\&sequence=3\#page=16}{Poona research station \textperiodcentered{} History of the Station} Chapter IV, model laboratory \textperiodcentered{} PDF 16.
+\entry{M}{https://en.wikisource.org/wiki/1911_Encyclop\%C3\%A6dia_Britannica/Water_Supply}{Encyclopaedia Britannica \textperiodcentered{} Water Supply, 1911} Masonry dams, line of pressures and uplift.
+\endgroup
+\sub{Evidence and replication}
+We inspected scans C--G and I, using the title page for I because a catalogue label differs. Other records were consulted through digitised text or indexed excerpts. The administration report H is a claim about dependable storage. It supplies no multi-year frequency series. The remaining priority is to recover the gauge books, original drawings, seasonal logs, contractor payrolls and accident records.
+
+\href{https://github.com/sanh2o/retro-engineering}{Source repository} \quad / \quad \href{https://sanh2o.github.io/retro-engineering/}{Interactive exhibit}
+
+Run \texttt{python3 scripts/build.py --check} with Python 3.9 or later. The repository contains 29 observations, 808 sensitivity cases and checksums for four scanned report volumes. Calculations are deterministic. Source transcriptions remain open to correction.
+\end{document}

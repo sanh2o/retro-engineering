@@ -1,0 +1,30 @@
+key,value,unit,source,meaning
+whole,4911,million ft3,A+B,Early reservoir contents
+above,3161,million ft3,A,Early contents above canal level
+area,3535,acre,A+B,Early reported surface area
+sill,59,ft,A,Canal bed above river bed
+depth,29,ft,A,Reported depth above sill in 1879–80 at full supply
+labour,10000,people per day,A,Average on relief earthworks on one canal section
+months,14,months,A,Relief earthwork period
+peak,21000,people,A,Highest daily count on those works
+relief,390000,Rs,A,Combined wages and relief on those works
+plank,4.11,ft,C,Observed level above finished crest on 14 October 1897
+right,13,days,C,Right canal clearance closure
+left,12,days,C,Left canal clearance closure
+gate,276190,Rs,D,Year expenditure on gates
+outlay,278847,Rs,D,Annual canal outlay in narrative
+credit,11214,Rs,D,Capital credit for disused portions
+masonry,264976,Rs,E,Headworks masonry during year
+works,267633,Rs,E,Works during year
+staff,38742,Rs,E,Establishment
+tools,1832,Rs,E,Tools and plant
+suspense,-168,Rs,E,Suspense adjustment
+net,308039,Rs,E,Canal net outlay on account 2
+available,3447,million ft3,F+G+I,After Poona deduction
+town,508,million ft3,F+G+I,Amount deducted in respect of Poona water supply
+laterArea,3753,acre,F+G+I,Full supply surface
+extra,794,million ft3,H,Reported added dependable end of monsoon supply
+height,8,ft,J,Approximate retention above original crest
+claim,25,percent,J,Approximate reported storage gain
+design,3955,million ft3,K,Design contents above outlet sill
+survey,3091,million ft3,K,1941–42 contents above outlet sill

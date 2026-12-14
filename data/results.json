@@ -1,0 +1,19 @@
+{
+  "below": 1750.0,
+  "depth_if_later_area_ft": 4.856843022673994,
+  "depth_if_old_area_ft": 5.156359791823339,
+  "diff_from_exact_quarter": 3.75,
+  "extra_Mm3": 22.483576194048002,
+  "gain_pct": 25.11863334387852,
+  "gap_design_survey": 864.0,
+  "geometry": 1231.8768,
+  "late_reference_acres": 3753.0,
+  "old_reference_acres": 3535.0,
+  "required_mean_acres": 2278.4664830119373,
+  "restored": 3955.0,
+  "share_of_later_pct": 20.075853350189636,
+  "shortcut_pct": 25.084031765424555,
+  "survey_shortfall_pct": 21.845764854614412,
+  "trapezoid": 1269.86112,
+  "whole_ratio_pct": 16.167786601506823
+}
